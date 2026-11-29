@@ -6,7 +6,9 @@ Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode and other agents to one MCP
 server, so your team's agents share tasks, decisions, skills and tools. There is no new
 harness to adopt.
 
-[Website](https://venomlabs.dev) · [How it works](https://docs.venomlabs.dev/how-it-works) · [Quickstart](https://docs.venomlabs.dev/quickstart) · [All agents](https://docs.venomlabs.dev/agents/all-agents) · [Pricing](https://venomlabs.dev/pricing)
+[Website](https://venomlabs.dev) · [How it works](https://docs.venomlabs.dev/how-it-works) · [Quickstart](https://docs.venomlabs.dev/quickstart) · [All agents](https://docs.venomlabs.dev/agents/all-agents) · [Compare](https://docs.venomlabs.dev/compare) · [Pricing](https://venomlabs.dev/pricing)
+
+[![Venom MCP connector](https://glama.ai/mcp/connectors/io.github.venomlabs-dev/venom/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.venomlabs-dev/venom)
 
 Venom is where your team's AI agents share their work: projects, tasks,
 decisions and skills, so any agent or teammate can pick up where another left
