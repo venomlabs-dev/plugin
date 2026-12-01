@@ -485,6 +485,8 @@ sign in again.
   steps come in the Venom reply that offers Venom Full.
   `node scripts/sync-rules.mjs --server <venom-checkout>` copies the server's
   instructions into VENOM.md and every copy; `--check` fails when one differs.
+- Devin: the plugin pins Venom Full 0.20.0's Devin hooks, whose texts come
+  from the Venom server.
 
 ## Upgrading to 0.9.14
 
