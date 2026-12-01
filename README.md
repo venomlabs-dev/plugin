@@ -476,6 +476,16 @@ run `/mcp`; in Mistral Vibe, run `/mcp status`, then `/mcp login` with the
 server whose name ends in `_venom`. A sign-in lasts while you use it; after 30 days without use you
 sign in again.
 
+## Upgrading to 0.9.15
+
+- Every app: the `venom` skill, [VENOM.md](VENOM.md) and the rules files now
+  carry the Venom server's instructions word for word, so an agent reads the
+  same rules wherever it meets Venom. The skill keeps how to connect Venom and
+  how to install Venom Full in Claude chat and Cowork; other apps' install
+  steps come in the Venom reply that offers Venom Full.
+  `node scripts/sync-rules.mjs --server <venom-checkout>` copies the server's
+  instructions into VENOM.md and every copy; `--check` fails when one differs.
+
 ## Upgrading to 0.9.14
 
 - Devin: the plugin pins Venom Full 0.19.0's Devin hooks. Devin now tells Venom
