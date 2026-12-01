@@ -476,6 +476,12 @@ run `/mcp`; in Mistral Vibe, run `/mcp status`, then `/mcp login` with the
 server whose name ends in `_venom`. A sign-in lasts while you use it; after 30 days without use you
 sign in again.
 
+## Upgrading to 0.9.14
+
+- Devin: the plugin pins Venom Full 0.19.0's Devin hooks. Devin now tells Venom
+  which task each session reads and which files it edits, so several Devin
+  sessions on one task see each other's parts. Other apps are unchanged.
+
 ## Upgrading to 0.9.13
 
 - Devin: the plugin pins Venom Full 0.17.0's Devin hooks. From 0.17.0, every
