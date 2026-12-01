@@ -1,6 +1,6 @@
 {
   "name": "venom",
-  "version": "0.9.13",
+  "version": "0.9.14",
   "displayName": "Venom",
   "description": "Share projects, tasks, decisions and skills between Devin and your teammates' agents, so any agent picks up where another left off",
   "shortDescription": "Multiplayer AI for your team",
@@ -38,7 +38,7 @@
       "source": "git-subdir",
       "url": "https://github.com/venomlabs-dev/venom-full.git",
       "path": "devin",
-      "sha": "70c297ebc081188ca2f5eea0f15bc44de0c563f0"
+      "sha": "4463c5cb18388262db365df0e21e90e044c3d758"
     }
   ]
 }
