@@ -476,6 +476,14 @@ run `/mcp`; in Mistral Vibe, run `/mcp status`, then `/mcp login` with the
 server whose name ends in `_venom`. A sign-in lasts while you use it; after 30 days without use you
 sign in again.
 
+## Upgrading to 0.9.16
+
+- Claude Code: the `venom` server's address can be set per folder. It stays
+  `https://mcp.venomlabs.dev` unless the `VENOM_MCP_URL` environment variable
+  says otherwise, which only people in several Venom organizations need: see
+  [Use several organizations](https://docs.venomlabs.dev/guides/several-organizations).
+  Nothing changes for anyone else.
+
 ## Upgrading to 0.9.15
 
 - Every app: the `venom` skill, [VENOM.md](VENOM.md) and the rules files now
